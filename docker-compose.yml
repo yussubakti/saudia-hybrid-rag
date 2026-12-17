@@ -1,0 +1,9 @@
+services:
+  saudia-hybrid-rag:
+    build: .
+    container_name: saudia-hybrid-rag
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    restart: unless-stopped

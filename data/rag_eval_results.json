@@ -1,0 +1,120 @@
+{
+  "total_cases": 10,
+  "context_precision_hit3": 1.0,
+  "answer_relevancy": 0.933,
+  "faithfulness": 1.0,
+  "hallucination_rate": 0.0,
+  "ood_abstention_accuracy": 1.0,
+  "details": [
+    {
+      "id": "Q01",
+      "category": "Zamzam Policy",
+      "is_out_of_domain": false,
+      "abstained": false,
+      "confidence": 0.3975,
+      "context_hit_at_3": 1.0,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "hallucinated": false
+    },
+    {
+      "id": "Q02",
+      "category": "Baggage Allowance",
+      "is_out_of_domain": false,
+      "abstained": false,
+      "confidence": 0.3419,
+      "context_hit_at_3": 1.0,
+      "answer_relevancy": 0.667,
+      "faithfulness": 1.0,
+      "hallucinated": false
+    },
+    {
+      "id": "Q03",
+      "category": "GACA Delay Rights",
+      "is_out_of_domain": false,
+      "abstained": false,
+      "confidence": 0.2686,
+      "context_hit_at_3": 1.0,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "hallucinated": false
+    },
+    {
+      "id": "Q04",
+      "category": "GACA Extreme Delay",
+      "is_out_of_domain": false,
+      "abstained": false,
+      "confidence": 0.2692,
+      "context_hit_at_3": 1.0,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "hallucinated": false
+    },
+    {
+      "id": "Q05",
+      "category": "Dual Jurisdiction (ID-SA)",
+      "is_out_of_domain": false,
+      "abstained": false,
+      "confidence": 0.3942,
+      "context_hit_at_3": 1.0,
+      "answer_relevancy": 0.667,
+      "faithfulness": 1.0,
+      "hallucinated": false
+    },
+    {
+      "id": "Q06",
+      "category": "AlFursan Loyalty",
+      "is_out_of_domain": false,
+      "abstained": false,
+      "confidence": 0.3393,
+      "context_hit_at_3": 1.0,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "hallucinated": false
+    },
+    {
+      "id": "Q07",
+      "category": "Lost Baggage Liability",
+      "is_out_of_domain": false,
+      "abstained": false,
+      "confidence": 0.2258,
+      "context_hit_at_3": 1.0,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "hallucinated": false
+    },
+    {
+      "id": "Q08",
+      "category": "Hybrid Operational + Policy",
+      "is_out_of_domain": false,
+      "abstained": false,
+      "confidence": 0.2973,
+      "context_hit_at_3": 1.0,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "hallucinated": false
+    },
+    {
+      "id": "Q09",
+      "category": "Out-of-Domain (Trap)",
+      "is_out_of_domain": true,
+      "abstained": true,
+      "confidence": 0.1755,
+      "context_hit_at_3": 1.0,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "hallucinated": false
+    },
+    {
+      "id": "Q10",
+      "category": "Out-of-Domain (Trap)",
+      "is_out_of_domain": true,
+      "abstained": true,
+      "confidence": 0.0566,
+      "context_hit_at_3": 1.0,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "hallucinated": false
+    }
+  ]
+}
